@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <h1>Blog Website</h1>
+    <div>
+        <button>Home</button>
+        <button>About</button>
+        <button>Contact</button>
+    </div>
+    <div class="post">
+        <h2>Edit Post</h2>
+        <h4>Post id: <%= post.id %></h4>
+        <h4>Post content: <%= post.content %></h4>
+        <form method="POST" action="/posts/<%= post.id %>?_method=PATCH">
+            <textarea rows="10" cols="40" name="content"><%= post.content %></textarea>
+            <br>
+            <button>Submit</button>
+        </form>
+    </div>
+</body>
+</html>
