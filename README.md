@@ -1,13 +1,32 @@
-# Blog Website
+# 🚀 Blog Application (CRUD)
 
-A simple blog website built with Node.js, Express, and EJS.
+A simple **CRUD Blog Application** built with **Node.js, Express, and EJS**.  
+Users can create, read, update, and delete blog posts.  
+This project demonstrates backend fundamentals with Express and EJS templating.
 
-## Features
-- Create, view, edit, and delete blog posts
+---
+
+## ✨ Features
+- Create new blog posts
+- View all posts
+- Edit posts
+- Delete posts
+- EJS templating for frontend
+- Method override for PATCH & DELETE
 - Responsive design with custom CSS
 - Clean project structure
 
-## Project Structure
+---
+
+## 🛠 Tech Stack
+- **Backend:** Node.js, Express.js  
+- **Frontend:** EJS Templates, HTML, CSS  
+- **Database (optional):** MongoDB with Mongoose  
+- **Other:** Method-Override, Body-Parser
+
+---
+
+## 📂 Project Structure
 ```
 Blog_WebSite/
 ├── index.js            # Main server file
@@ -22,7 +41,9 @@ Blog_WebSite/
 └── .gitignore          # Files/folders ignored by git
 ```
 
-## Getting Started
+---
+
+## 🚦 Getting Started
 1. Install dependencies:
    ```sh
    npm install
@@ -33,12 +54,16 @@ Blog_WebSite/
    ```
 3. Visit `http://localhost:3000` in your browser.
 
-## Environment Variables
+---
+
+## 🔐 Environment Variables
 Create a `.env` file for any secrets or configuration (if needed). Example:
 ```
 PORT=3000
 DB_URL=your_database_url
 ```
 
-## License
+---
+
+## 📄 License
 MIT
